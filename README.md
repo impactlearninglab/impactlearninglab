@@ -1,16 +1,29 @@
-## Hi there 👋
+# Impact Learning Lab 🚀
 
-<!--
-**impactlearninglab/impactlearninglab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tech education through code. Practical tutorials, AI projects, and open-source learning resources.
 
-Here are some ideas to get you started:
+## 🔧 What we do
+- **AI/ML Tutorials** - Hands-on projects with Python, TensorFlow, PyTorch
+- **Web Dev Guides** - Modern stacks (React, Next.js, Node.js)
+- **Tech Tools** - Useful scripts and automation tools
+- **Learning Resources** - Curated lists and starter templates
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Repositories
+- [tutorial-ai-basics](https://github.com/impactlearninglab/tutorial-ai-basics) - Introduction to AI concepts
+- [web-dev-starter](https://github.com/impactlearninglab/web-dev-starter) - Modern web dev template
+- [python-automation](https://github.com/impactlearninglab/python-automation) - Practical Python scripts
+
+## 🌐 Connect
+- Website: https://impactlearninglab.io
+- Contact: contact@impactlearninglab.io
+- Twitter: [@ImpactLearnLab](https://twitter.com/ImpactLearnLab)
+- YouTube: [Impact Learning Lab](https://youtube.com/@ImpactLearningLab)
+
+## 📚 Learning Paths
+1. AI/ML Fundamentals
+2. Full-Stack Development  
+3. DevOps & Automation
+4. Data Science Essentials
+
+---
+*Making tech learning accessible and practical.*
